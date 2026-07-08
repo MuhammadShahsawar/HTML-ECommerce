@@ -1,0 +1,14 @@
+# PureCart — HTML5 E-Commerce
+# https://html-ecommerce.roboticela.com
+
+User-agent: *
+Allow: /
+
+# Static assets
+Allow: /assets/
+
+# Pages
+Allow: /pages/
+
+# Sitemap
+Sitemap: https://html-ecommerce.roboticela.com/sitemap.xml
