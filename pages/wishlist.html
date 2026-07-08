@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your wishlist at PureCart — save products for later.">
+  <title>Wishlist | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>My Wishlist</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html" aria-current="page">Wishlist</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="wishlist-heading">
+      <h2 id="wishlist-heading">My Wishlist</h2>
+      <p>You have <strong>4 items</strong> saved. Move items to cart or remove them anytime.</p>
+
+      <p>Wishlist capacity: <meter value="4" min="0" max="50" low="40" high="45" optimum="10">4 of 50</meter></p>
+
+      <form method="get" aria-label="Wishlist management">
+        <table>
+          <caption>Saved Items</caption>
+          <thead>
+            <tr>
+              <th scope="col">Product</th>
+              <th scope="col">Category</th>
+              <th scope="col">Price</th>
+              <th scope="col">Added</th>
+              <th scope="col">Availability</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <a href="product-details.html?id=2">Smart Watch Series X</a>
+              </td>
+              <td>Wearables</td>
+              <td><data value="199.99">$199.99</data></td>
+              <td><time datetime="2026-07-01">Jul 1, 2026</time></td>
+              <td><meter value="60" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+              <td>
+                <button type="submit" formaction="cart.html" name="add" value="2">Add to Cart</button>
+                <button type="submit" formaction="wishlist.html" name="remove" value="2">Remove</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="product-details.html?id=5">Mechanical Keyboard RGB</a>
+              </td>
+              <td>Accessories</td>
+              <td><data value="79.99">$79.99</data></td>
+              <td><time datetime="2026-06-28">Jun 28, 2026</time></td>
+              <td><meter value="45" min="0" max="100" low="20" high="80" optimum="100">Low Stock</meter></td>
+              <td>
+                <button type="submit" formaction="cart.html" name="add" value="5">Add to Cart</button>
+                <button type="submit" formaction="wishlist.html" name="remove" value="5">Remove</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="product-details.html?id=7">Running Shoes Pro</a>
+              </td>
+              <td>Sports</td>
+              <td><data value="119.99">$119.99</data></td>
+              <td><time datetime="2026-06-20">Jun 20, 2026</time></td>
+              <td><meter value="55" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+              <td>
+                <button type="submit" formaction="cart.html" name="add" value="7">Add to Cart</button>
+                <button type="submit" formaction="wishlist.html" name="remove" value="7">Remove</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="product-details.html?id=9">JavaScript: The Definitive Guide</a>
+              </td>
+              <td>Books</td>
+              <td><data value="49.99">$49.99</data></td>
+              <td><time datetime="2026-06-15">Jun 15, 2026</time></td>
+              <td><meter value="30" min="0" max="100" low="20" high="80" optimum="100">Low Stock</meter></td>
+              <td>
+                <button type="submit" formaction="cart.html" name="add" value="9">Add to Cart</button>
+                <button type="submit" formaction="wishlist.html" name="remove" value="9">Remove</button>
+              </td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="2">Wishlist Total</th>
+              <td colspan="4"><data value="449.96">$449.96</data></td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <p>
+          <button type="submit" formaction="cart.html" name="add_all" value="1">Add All to Cart</button>
+          <button type="submit" formaction="wishlist.html" name="clear" value="1">Clear Wishlist</button>
+        </p>
+      </form>
+    </section>
+
+    <section aria-labelledby="share-heading">
+      <h2 id="share-heading">Share Your Wishlist</h2>
+      <form method="get" aria-label="Share wishlist">
+        <fieldset>
+          <legend>Share via Email</legend>
+          <label for="share-email">Recipient email:</label>
+          <input type="email" id="share-email" name="share_to" placeholder="friend@example.com">
+          <label for="share-message">Message:</label>
+          <textarea id="share-message" name="message" rows="3" placeholder="Check out my wishlist!"></textarea>
+          <button type="submit" formaction="contact.html">Send</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <aside aria-labelledby="tips-heading">
+      <h2 id="tips-heading">Wishlist Tips</h2>
+      <details>
+        <summary>Price drop alerts</summary>
+        <p>When logged in, you'll be notified if a wishlist item goes on sale. <a href="login.html">Log in</a> to enable alerts.</p>
+      </details>
+      <details>
+        <summary>Sharing with friends</summary>
+        <p>Share your wishlist link with friends and family for gift ideas.</p>
+      </details>
+    </aside>
+
+    <section aria-labelledby="recommended-heading">
+      <h2 id="recommended-heading">You Might Also Like</h2>
+      <ul>
+        <li><a href="product-details.html?id=4">USB-C Hub 7-in-1</a> — <data value="34.99">$34.99</data></li>
+        <li><a href="product-details.html?id=11">Yoga Mat Premium</a> — <data value="39.99">$39.99</data></li>
+        <li><a href="product-details.html?id=12">Denim Jacket Vintage</a> — <data value="69.99">$69.99</data></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart · <a href="products.html">Continue Shopping</a></small></p>
+  </footer>
+</body>
+</html>

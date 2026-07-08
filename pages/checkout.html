@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete your purchase at PureCart checkout.">
+  <title>Checkout | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>Checkout</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-label="Checkout steps">
+      <ol>
+        <li><a href="cart.html">Cart</a></li>
+        <li aria-current="step">Checkout</li>
+        <li>Confirmation</li>
+      </ol>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="checkout-heading">
+      <h2 id="checkout-heading">Checkout</h2>
+
+      <label for="checkout-progress">Order completion:</label>
+      <progress id="checkout-progress" value="66" max="100">66%</progress>
+      <span>Step 2 of 3 — Payment &amp; Shipping</span>
+
+      <form action="orders.html" method="get" aria-label="Checkout form">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <label for="email">Email address:</label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+
+          <label for="phone">Phone number:</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+1 (555) 000-0000" pattern="[\+]?[0-9\s\-\(\)]+">
+        </fieldset>
+
+        <fieldset>
+          <legend>Shipping Address</legend>
+          <label for="fullname">Full name:</label>
+          <input type="text" id="fullname" name="fullname" required autocomplete="name">
+
+          <label for="address1">Address line 1:</label>
+          <input type="text" id="address1" name="address1" required autocomplete="address-line1">
+
+          <label for="address2">Address line 2:</label>
+          <input type="text" id="address2" name="address2" autocomplete="address-line2">
+
+          <label for="city">City:</label>
+          <input type="text" id="city" name="city" required autocomplete="address-level2">
+
+          <label for="state">State / Province:</label>
+          <input type="text" id="state" name="state" required autocomplete="address-level1" list="states">
+          <datalist id="states">
+            <option value="California">
+            <option value="New York">
+            <option value="Texas">
+            <option value="Florida">
+            <option value="Illinois">
+          </datalist>
+
+          <label for="zip">ZIP / Postal code:</label>
+          <input type="text" id="zip" name="zip" required autocomplete="postal-code" pattern="[0-9]{5}(-[0-9]{4})?">
+
+          <label for="country">Country:</label>
+          <select id="country" name="country" required autocomplete="country-name">
+            <option value="US" selected>United States</option>
+            <option value="CA">Canada</option>
+            <option value="GB">United Kingdom</option>
+            <option value="AU">Australia</option>
+            <option value="DE">Germany</option>
+            <option value="PK">Pakistan</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Shipping Method</legend>
+          <label><input type="radio" name="shipping" value="standard" checked> Standard (5–7 days) — FREE</label>
+          <label><input type="radio" name="shipping" value="express"> Express (2–3 days) — <data value="12.99">$12.99</data></label>
+          <label><input type="radio" name="shipping" value="overnight"> Overnight — <data value="24.99">$24.99</data></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment Method</legend>
+          <label><input type="radio" name="payment" value="card" checked> Credit / Debit Card</label>
+          <label><input type="radio" name="payment" value="paypal"> PayPal</label>
+          <label><input type="radio" name="payment" value="bank"> Bank Transfer</label>
+
+          <label for="card-number">Card number:</label>
+          <input type="text" id="card-number" name="card_number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" pattern="[0-9\s]{13,19}">
+
+          <label for="card-name">Name on card:</label>
+          <input type="text" id="card-name" name="card_name" autocomplete="cc-name">
+
+          <label for="expiry">Expiry date:</label>
+          <input type="month" id="expiry" name="expiry" autocomplete="cc-exp">
+
+          <label for="cvv">CVV:</label>
+          <input type="password" id="cvv" name="cvv" autocomplete="cc-csc" pattern="[0-9]{3,4}" maxlength="4">
+        </fieldset>
+
+        <fieldset>
+          <legend>Order Notes</legend>
+          <label for="notes">Special instructions (optional):</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Delivery instructions, gift message, etc."></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Terms &amp; Conditions</legend>
+          <label>
+            <input type="checkbox" name="terms" required>
+            I agree to the <a href="../index.html">Terms of Service</a> and <a href="../index.html">Privacy Policy</a>
+          </label>
+          <label>
+            <input type="checkbox" name="newsletter">
+            Subscribe to newsletter for exclusive deals
+          </label>
+        </fieldset>
+
+        <aside aria-labelledby="summary-heading">
+          <h3 id="summary-heading">Order Summary</h3>
+          <table>
+            <caption>Order Totals</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Subtotal (3 items)</th>
+                <td><data value="184.97">$184.97</data></td>
+              </tr>
+              <tr>
+                <th scope="row">Shipping</th>
+                <td><data value="0">FREE</data></td>
+              </tr>
+              <tr>
+                <th scope="row">Tax</th>
+                <td><data value="14.80">$14.80</data></td>
+              </tr>
+              <tr>
+                <th scope="row">Total</th>
+                <td><strong><data value="199.77">$199.77</data></strong></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>Payment security: <meter value="100" min="0" max="100" optimum="100">100% secure</meter></p>
+        </aside>
+
+        <p>
+          <button type="submit">Place Order</button>
+          <a href="cart.html">Back to Cart</a>
+        </p>
+      </form>
+    </section>
+
+    <section aria-labelledby="security-heading">
+      <h2 id="security-heading">Secure Checkout</h2>
+      <details>
+        <summary>How we protect your data</summary>
+        <p>All payment information is transmitted securely. We never store full card numbers on our servers.</p>
+      </details>
+      <details>
+        <summary>Return policy reminder</summary>
+        <p>30-day hassle-free returns on all items. See our full return policy on the contact page.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      Questions? Contact <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a>
+    </address>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart</small></p>
+  </footer>
+</body>
+</html>

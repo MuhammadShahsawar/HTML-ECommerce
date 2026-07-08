@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your PureCart account to manage orders, wishlist, and more.">
+  <title>Login | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>Account Login</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html" aria-current="page">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="login-heading">
+      <h2 id="login-heading">Sign In to Your Account</h2>
+      <p>Welcome back! Enter your credentials to access your orders, wishlist, and account settings.</p>
+
+      <form action="orders.html" method="get" aria-label="Login form">
+        <fieldset>
+          <legend>Login Credentials</legend>
+
+          <label for="login-email">Email address:</label>
+          <input type="email" id="login-email" name="email" required autocomplete="username" placeholder="you@example.com">
+
+          <label for="login-password">Password:</label>
+          <input type="password" id="login-password" name="password" required autocomplete="current-password" minlength="8">
+
+          <label>
+            <input type="checkbox" name="remember" value="yes">
+            Remember me on this device
+          </label>
+
+          <p>
+            <button type="submit">Sign In</button>
+          </p>
+        </fieldset>
+      </form>
+
+      <p>Don't have an account? <a href="register.html">Create one now</a></p>
+      <p><a href="contact.html">Forgot your password?</a></p>
+    </section>
+
+    <aside aria-labelledby="benefits-heading">
+      <h2 id="benefits-heading">Account Benefits</h2>
+      <ul>
+        <li>Track orders in real-time</li>
+        <li>Save items to your wishlist</li>
+        <li>Faster checkout with saved addresses</li>
+        <li>Exclusive member discounts</li>
+        <li>Order history and easy reordering</li>
+      </ul>
+
+      <p>Member satisfaction: <meter value="96" min="0" max="100" optimum="100">96%</meter></p>
+    </aside>
+
+    <section aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Demo Credentials</h2>
+      <details>
+        <summary>View demo login info</summary>
+        <table>
+          <caption>Demo Account (for testing)</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Email</th>
+              <td><code>demo@purecart.com</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Password</th>
+              <td><code>demo1234</code></td>
+            </tr>
+          </tbody>
+        </table>
+        <p><small>This is a static HTML demo — no actual authentication is performed.</small></p>
+      </details>
+    </section>
+
+    <section aria-labelledby="social-heading">
+      <h2 id="social-heading">Alternative Sign-In</h2>
+      <form method="get" aria-label="Social login">
+        <fieldset>
+          <legend>Sign in with</legend>
+          <button type="submit" formaction="orders.html" name="provider" value="google">Continue with Google</button>
+          <button type="submit" formaction="orders.html" name="provider" value="github">Continue with GitHub</button>
+          <button type="submit" formaction="orders.html" name="provider" value="apple">Continue with Apple</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart · <a href="register.html">Register</a> · <a href="contact.html">Help</a></small></p>
+  </footer>
+</body>
+</html>

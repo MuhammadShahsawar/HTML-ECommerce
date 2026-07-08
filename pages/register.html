@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a new PureCart account to start shopping.">
+  <title>Register | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>Create Account</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" aria-current="page">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="register-heading">
+      <h2 id="register-heading">Create Your Account</h2>
+      <p>Join PureCart today and enjoy exclusive benefits, faster checkout, and order tracking.</p>
+
+      <p>Registration progress: <progress value="0" max="100" id="reg-progress">0%</progress></p>
+
+      <form action="login.html" method="get" aria-label="Registration form">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="first-name">First name:</label>
+          <input type="text" id="first-name" name="first_name" required autocomplete="given-name">
+
+          <label for="last-name">Last name:</label>
+          <input type="text" id="last-name" name="last_name" required autocomplete="family-name">
+
+          <label for="reg-email">Email address:</label>
+          <input type="email" id="reg-email" name="email" required autocomplete="email" placeholder="you@example.com">
+
+          <label for="reg-phone">Phone number (optional):</label>
+          <input type="tel" id="reg-phone" name="phone" autocomplete="tel">
+
+          <label for="dob">Date of birth:</label>
+          <input type="date" id="dob" name="dob" min="1920-01-01" max="2010-12-31">
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Security</legend>
+
+          <label for="reg-password">Password:</label>
+          <input type="password" id="reg-password" name="password" required autocomplete="new-password" minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="At least 8 characters with uppercase, lowercase, and a number">
+
+          <label for="confirm-password">Confirm password:</label>
+          <input type="password" id="confirm-password" name="confirm_password" required autocomplete="new-password" minlength="8">
+
+          <p><small>Password strength requirement: <meter value="0" min="0" max="100" low="33" high="66" optimum="100">Enter password</meter></small></p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <label for="gender">Gender (optional):</label>
+          <select id="gender" name="gender">
+            <option value="">Prefer not to say</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="country">Country:</label>
+          <select id="country" name="country" required autocomplete="country-name">
+            <option value="">Select country</option>
+            <option value="US">United States</option>
+            <option value="CA">Canada</option>
+            <option value="GB">United Kingdom</option>
+            <option value="AU">Australia</option>
+            <option value="PK">Pakistan</option>
+            <option value="DE">Germany</option>
+            <option value="FR">France</option>
+            <option value="IN">India</option>
+          </select>
+
+          <label>Preferred categories:</label>
+          <label><input type="checkbox" name="interests" value="electronics"> Electronics</label>
+          <label><input type="checkbox" name="interests" value="clothing"> Clothing</label>
+          <label><input type="checkbox" name="interests" value="sports"> Sports</label>
+          <label><input type="checkbox" name="interests" value="home"> Home &amp; Garden</label>
+          <label><input type="checkbox" name="interests" value="books"> Books</label>
+
+          <label>
+            <input type="checkbox" name="newsletter" value="yes" checked>
+            Subscribe to newsletter
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Terms</legend>
+          <label>
+            <input type="checkbox" name="terms" required>
+            I agree to the <a href="../index.html">Terms of Service</a>
+          </label>
+          <label>
+            <input type="checkbox" name="privacy" required>
+            I agree to the <a href="../index.html">Privacy Policy</a>
+          </label>
+        </fieldset>
+
+        <p>
+          <button type="submit">Create Account</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+
+      <p>Already have an account? <a href="login.html">Sign in here</a></p>
+    </section>
+
+    <aside aria-labelledby="why-heading">
+      <h2 id="why-heading">Why Join PureCart?</h2>
+      <blockquote cite="https://html-ecommerce.roboticela.com">
+        <p>"Creating an account takes less than a minute and unlocks the full shopping experience."</p>
+      </blockquote>
+
+      <details open>
+        <summary>Member perks</summary>
+        <ul>
+          <li>Free shipping on orders over <data value="50">$50</data></li>
+          <li>Early access to sales</li>
+          <li>Birthday discount</li>
+          <li>Priority customer support</li>
+        </ul>
+      </details>
+    </aside>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart · <a href="login.html">Login</a> · <a href="contact.html">Contact</a></small></p>
+  </footer>
+</body>
+</html>

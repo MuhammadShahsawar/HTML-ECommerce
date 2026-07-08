@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PureCart — A complete e-commerce website built with pure HTML5. No CSS, no JavaScript, no frameworks.">
+  <meta name="author" content="Muhammad Shahsawar">
+  <meta name="keywords" content="HTML5, e-commerce, semantic HTML, pure HTML, online store">
+  <meta name="theme-color" content="#e34c26">
+  <title>PureCart — Home | HTML5 E-Commerce</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://html-ecommerce.roboticela.com/">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1>PureCart</h1>
+      <p>Your trusted HTML5-only online marketplace</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="pages/products.html">Products</a></li>
+        <li><a href="pages/categories.html">Categories</a></li>
+        <li><a href="pages/cart.html">Cart</a></li>
+        <li><a href="pages/wishlist.html">Wishlist</a></li>
+        <li><a href="pages/orders.html">Orders</a></li>
+        <li><a href="pages/login.html">Login</a></li>
+        <li><a href="pages/register.html">Register</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <form role="search" aria-label="Site search" action="pages/products.html" method="get">
+      <label for="search">Search products:</label>
+      <input type="search" id="search" name="q" placeholder="Search products..." list="search-suggestions">
+      <datalist id="search-suggestions">
+        <option value="Wireless Headphones">
+        <option value="Smart Watch">
+        <option value="Laptop Stand">
+        <option value="USB-C Hub">
+        <option value="Mechanical Keyboard">
+      </datalist>
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Welcome to PureCart</h2>
+      <p>Discover quality products crafted for everyday life. Built entirely with <abbr title="HyperText Markup Language 5">HTML5</abbr> — semantic, accessible, and framework-free.</p>
+
+      <figure>
+        <img src="assets/icon.svg" alt="PureCart logo — shopping cart with HTML5 shield" width="128" height="128">
+        <figcaption>PureCart — Pure HTML5 E-Commerce</figcaption>
+      </figure>
+
+      <p><strong>Free shipping</strong> on orders over <data value="50">$50.00</data>. <mark>New arrivals</mark> added weekly.</p>
+
+      <p>
+        <a href="pages/products.html">Browse All Products</a> |
+        <a href="pages/categories.html">Shop by Category</a> |
+        <a href="pages/register.html">Create Account</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Products</h2>
+
+      <article>
+        <header>
+          <h3><a href="pages/product-details.html?id=1">Wireless Headphones Pro</a></h3>
+          <p>Electronics · <time datetime="2026-03-15">March 15, 2026</time></p>
+        </header>
+        <p>Active noise cancellation, 40-hour battery life, premium comfort.</p>
+        <p>Price: <data value="89.99">$89.99</data> · Rating:
+          <meter value="4.5" min="0" max="5" low="2" high="4" optimum="5" title="4.5 out of 5 stars">4.5/5</meter>
+        </p>
+        <footer>
+          <a href="pages/product-details.html?id=1">View Details</a> |
+          <a href="pages/cart.html">Add to Cart</a> |
+          <a href="pages/wishlist.html">Add to Wishlist</a>
+        </footer>
+      </article>
+
+      <article>
+        <header>
+          <h3><a href="pages/product-details.html?id=2">Smart Watch Series X</a></h3>
+          <p>Wearables · <time datetime="2026-02-20">February 20, 2026</time></p>
+        </header>
+        <p>Health tracking, GPS, water resistant to 50 meters.</p>
+        <p>Price: <data value="199.99">$199.99</data> · Rating:
+          <meter value="4.8" min="0" max="5" low="2" high="4" optimum="5" title="4.8 out of 5 stars">4.8/5</meter>
+        </p>
+        <footer>
+          <a href="pages/product-details.html?id=2">View Details</a> |
+          <a href="pages/cart.html">Add to Cart</a> |
+          <a href="pages/wishlist.html">Add to Wishlist</a>
+        </footer>
+      </article>
+
+      <article>
+        <header>
+          <h3><a href="pages/product-details.html?id=3">Ergonomic Laptop Stand</a></h3>
+          <p>Accessories · <time datetime="2026-01-10">January 10, 2026</time></p>
+        </header>
+        <p>Aluminum build, adjustable height, improves posture and airflow.</p>
+        <p>Price: <data value="45.00">$45.00</data> · Rating:
+          <meter value="4.2" min="0" max="5" low="2" high="4" optimum="5" title="4.2 out of 5 stars">4.2/5</meter>
+        </p>
+        <footer>
+          <a href="pages/product-details.html?id=3">View Details</a> |
+          <a href="pages/cart.html">Add to Cart</a> |
+          <a href="pages/wishlist.html">Add to Wishlist</a>
+        </footer>
+      </article>
+    </section>
+
+    <section aria-labelledby="categories-heading">
+      <h2 id="categories-heading">Shop by Category</h2>
+      <nav aria-label="Category shortcuts">
+        <ul>
+          <li><a href="pages/categories.html#electronics">Electronics</a></li>
+          <li><a href="pages/categories.html#clothing">Clothing</a></li>
+          <li><a href="pages/categories.html#home-garden">Home &amp; Garden</a></li>
+          <li><a href="pages/categories.html#sports">Sports &amp; Outdoors</a></li>
+          <li><a href="pages/categories.html#books">Books &amp; Media</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section aria-labelledby="promo-heading">
+      <h2 id="promo-heading">Summer Sale Progress</h2>
+      <p>Our summer sale is <strong>75% complete</strong> — shop before it ends!</p>
+      <label for="sale-progress">Sale completion:</label>
+      <progress id="sale-progress" value="75" max="100">75%</progress>
+      <span>75% sold</span>
+    </section>
+
+    <section aria-labelledby="media-heading">
+      <h2 id="media-heading">Product Showcase</h2>
+
+      <h3>Product Demo Video</h3>
+      <video controls width="640" height="360" poster="assets/icon.svg">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        <track kind="captions" src="assets/captions.vtt" srclang="en" label="English" default>
+        Your browser does not support the video element.
+      </video>
+
+      <h3>Store Ambience Audio</h3>
+      <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <aside aria-labelledby="news-heading">
+      <h2 id="news-heading">Latest News</h2>
+      <blockquote cite="https://html-ecommerce.roboticela.com">
+        <p>"PureCart proves that a fully functional e-commerce experience can be built with nothing but semantic HTML5."</p>
+        <footer>— <cite>Tech Review Weekly</cite></footer>
+      </blockquote>
+
+      <address>
+        Contact us at <a href="mailto:muhammad@roboticela.com">muhammad@roboticela.com</a><br>
+        Visit <a href="https://html-ecommerce.roboticela.com">html-ecommerce.roboticela.com</a>
+      </address>
+    </aside>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+      <details>
+        <summary>What payment methods do you accept?</summary>
+        <p>We accept Visa, MasterCard, American Express, PayPal, and bank transfers. All payments are processed securely at checkout.</p>
+      </details>
+
+      <details>
+        <summary>What is your return policy?</summary>
+        <p>We offer a 30-day hassle-free return policy on all unused items in original packaging. Contact our support team to initiate a return.</p>
+      </details>
+
+      <details open>
+        <summary>How long does shipping take?</summary>
+        <p>Standard shipping takes 5–7 business days. Express shipping (2–3 days) is available at checkout for an additional fee.</p>
+      </details>
+
+      <details>
+        <summary>Do you ship internationally?</summary>
+        <p>Yes! We ship to over 50 countries worldwide. International shipping rates are calculated at checkout based on destination and weight.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="stats-heading">
+      <h2 id="stats-heading">Store Statistics</h2>
+      <table>
+        <caption>PureCart at a Glance</caption>
+        <thead>
+          <tr>
+            <th scope="col">Metric</th>
+            <th scope="col">Value</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Total Products</th>
+            <td>1,250+</td>
+            <td><meter value="85" min="0" max="100" optimum="100">85%</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Happy Customers</th>
+            <td>50,000+</td>
+            <td><meter value="98" min="0" max="100" optimum="100">98%</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Orders Fulfilled</th>
+            <td>120,000+</td>
+            <td><meter value="99" min="0" max="100" optimum="100">99%</meter></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer Satisfaction</th>
+            <td>4.7 / 5</td>
+            <td><meter value="94" min="0" max="100" optimum="100">94%</meter></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="3">Last updated: <time datetime="2026-07-08">July 8, 2026</time></th>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section aria-labelledby="newsletter-heading">
+      <h2 id="newsletter-heading">Subscribe to Our Newsletter</h2>
+      <form action="pages/contact.html" method="get" aria-label="Newsletter subscription">
+        <fieldset>
+          <legend>Newsletter Signup</legend>
+          <label for="newsletter-email">Email address:</label>
+          <input type="email" id="newsletter-email" name="email" required autocomplete="email" placeholder="you@example.com">
+          <label>
+            <input type="checkbox" name="agree" required>
+            I agree to receive promotional emails
+          </label>
+          <button type="submit">Subscribe</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/products.html">Products</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="pages/login.html">Login</a></li>
+        <li><a href="https://github.com/MuhammadShahsawar/html-ecommerce" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart by <a href="mailto:muhammad@roboticela.com">Muhammad Shahsawar</a>. Licensed under <a href="LICENSE">MIT License</a>.</small></p>
+
+    <p><small>Built with pure <abbr title="HyperText Markup Language 5">HTML5</abbr> — no CSS, no JavaScript, no frameworks.</small></p>
+  </footer>
+
+  <template id="product-card-template">
+    <article>
+      <h3>Product Name</h3>
+      <p>Product description placeholder.</p>
+    </article>
+  </template>
+
+  <dialog open aria-labelledby="promo-dialog-title">
+    <h2 id="promo-dialog-title">Summer Sale!</h2>
+    <p>Get <strong>25% off</strong> select electronics. Use code <kbd>SUMMER25</kbd> at checkout.</p>
+    <form method="dialog">
+      <button type="submit">Got it!</button>
+    </form>
+  </dialog>
+
+  <p hidden aria-hidden="true">Site version: 1.0.0</p>
+</body>
+</html>

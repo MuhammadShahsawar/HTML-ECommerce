@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all products at PureCart — HTML5-only e-commerce store.">
+  <title>Products | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>All Products</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <form role="search" aria-label="Product search" method="get">
+      <label for="filter-search">Filter products:</label>
+      <input type="search" id="filter-search" name="q" placeholder="Search by name...">
+      <label for="sort">Sort by:</label>
+      <select id="sort" name="sort">
+        <option value="name">Name</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="price-high">Price: High to Low</option>
+        <option value="rating">Rating</option>
+        <option value="newest">Newest</option>
+      </select>
+      <button type="submit">Apply</button>
+    </form>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="products-heading">
+      <h2 id="products-heading">Product Catalog</h2>
+      <p>Browse our complete collection of <strong>12 products</strong> across multiple categories.</p>
+
+      <table>
+        <caption>All Available Products</caption>
+        <thead>
+          <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Product</th>
+            <th scope="col">Category</th>
+            <th scope="col">Price</th>
+            <th scope="col">Rating</th>
+            <th scope="col">Stock</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td><a href="product-details.html?id=1">Wireless Headphones Pro</a></td>
+            <td>Electronics</td>
+            <td><data value="89.99">$89.99</data></td>
+            <td><meter value="4.5" min="0" max="5" optimum="5">4.5</meter></td>
+            <td><meter value="80" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td><a href="product-details.html?id=2">Smart Watch Series X</a></td>
+            <td>Wearables</td>
+            <td><data value="199.99">$199.99</data></td>
+            <td><meter value="4.8" min="0" max="5" optimum="5">4.8</meter></td>
+            <td><meter value="60" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>003</td>
+            <td><a href="product-details.html?id=3">Ergonomic Laptop Stand</a></td>
+            <td>Accessories</td>
+            <td><data value="45.00">$45.00</data></td>
+            <td><meter value="4.2" min="0" max="5" optimum="5">4.2</meter></td>
+            <td><meter value="95" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>004</td>
+            <td><a href="product-details.html?id=4">USB-C Hub 7-in-1</a></td>
+            <td>Electronics</td>
+            <td><data value="34.99">$34.99</data></td>
+            <td><meter value="4.0" min="0" max="5" optimum="5">4.0</meter></td>
+            <td><meter value="70" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>005</td>
+            <td><a href="product-details.html?id=5">Mechanical Keyboard RGB</a></td>
+            <td>Accessories</td>
+            <td><data value="79.99">$79.99</data></td>
+            <td><meter value="4.6" min="0" max="5" optimum="5">4.6</meter></td>
+            <td><meter value="45" min="0" max="100" low="20" high="80" optimum="100">Low Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>006</td>
+            <td><a href="product-details.html?id=6">Cotton T-Shirt Classic</a></td>
+            <td>Clothing</td>
+            <td><data value="24.99">$24.99</data></td>
+            <td><meter value="4.3" min="0" max="5" optimum="5">4.3</meter></td>
+            <td><meter value="90" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>007</td>
+            <td><a href="product-details.html?id=7">Running Shoes Pro</a></td>
+            <td>Sports</td>
+            <td><data value="119.99">$119.99</data></td>
+            <td><meter value="4.7" min="0" max="5" optimum="5">4.7</meter></td>
+            <td><meter value="55" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>008</td>
+            <td><a href="product-details.html?id=8">Ceramic Plant Pot Set</a></td>
+            <td>Home &amp; Garden</td>
+            <td><data value="29.99">$29.99</data></td>
+            <td><meter value="4.1" min="0" max="5" optimum="5">4.1</meter></td>
+            <td><meter value="75" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>009</td>
+            <td><a href="product-details.html?id=9">JavaScript: The Definitive Guide</a></td>
+            <td>Books</td>
+            <td><data value="49.99">$49.99</data></td>
+            <td><meter value="4.9" min="0" max="5" optimum="5">4.9</meter></td>
+            <td><meter value="30" min="0" max="100" low="20" high="80" optimum="100">Low Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>010</td>
+            <td><a href="product-details.html?id=10">Wireless Mouse Silent</a></td>
+            <td>Electronics</td>
+            <td><data value="29.99">$29.99</data></td>
+            <td><meter value="4.4" min="0" max="5" optimum="5">4.4</meter></td>
+            <td><meter value="85" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>011</td>
+            <td><a href="product-details.html?id=11">Yoga Mat Premium</a></td>
+            <td>Sports</td>
+            <td><data value="39.99">$39.99</data></td>
+            <td><meter value="4.5" min="0" max="5" optimum="5">4.5</meter></td>
+            <td><meter value="65" min="0" max="100" low="20" high="80" optimum="100">In Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+          <tr>
+            <td>012</td>
+            <td><a href="product-details.html?id=12">Denim Jacket Vintage</a></td>
+            <td>Clothing</td>
+            <td><data value="69.99">$69.99</data></td>
+            <td><meter value="4.0" min="0" max="5" optimum="5">4.0</meter></td>
+            <td><meter value="40" min="0" max="100" low="20" high="80" optimum="100">Low Stock</meter></td>
+            <td><a href="cart.html">Cart</a> | <a href="wishlist.html">Wishlist</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Advanced Filters</h2>
+      <form method="get" aria-label="Product filters">
+        <fieldset>
+          <legend>Price Range</legend>
+          <label for="price-min">Min price ($):</label>
+          <input type="number" id="price-min" name="price_min" min="0" max="500" value="0" step="0.01">
+          <label for="price-max">Max price ($):</label>
+          <input type="number" id="price-max" name="price_max" min="0" max="500" value="500" step="0.01">
+        </fieldset>
+
+        <fieldset>
+          <legend>Categories</legend>
+          <label><input type="checkbox" name="cat" value="electronics"> Electronics</label>
+          <label><input type="checkbox" name="cat" value="clothing"> Clothing</label>
+          <label><input type="checkbox" name="cat" value="sports"> Sports</label>
+          <label><input type="checkbox" name="cat" value="home"> Home &amp; Garden</label>
+          <label><input type="checkbox" name="cat" value="books"> Books</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Availability</legend>
+          <label><input type="radio" name="availability" value="all" checked> All</label>
+          <label><input type="radio" name="availability" value="in-stock"> In Stock Only</label>
+          <label><input type="radio" name="availability" value="sale"> On Sale</label>
+        </fieldset>
+
+        <button type="submit">Filter Products</button>
+        <button type="reset">Clear Filters</button>
+      </form>
+    </section>
+
+    <aside aria-labelledby="tips-heading">
+      <h2 id="tips-heading">Shopping Tips</h2>
+      <details>
+        <summary>How to compare products?</summary>
+        <p>Use the rating meters and price columns in the table above to compare products side by side.</p>
+      </details>
+      <details>
+        <summary>Free shipping eligibility</summary>
+        <p>Orders over <data value="50">$50.00</data> qualify for free standard shipping.</p>
+      </details>
+    </aside>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart · <a href="contact.html">Contact</a> · <a href="../LICENSE">License</a></small></p>
+  </footer>
+</body>
+</html>

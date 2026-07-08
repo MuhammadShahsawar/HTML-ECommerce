@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View your order history and track shipments at PureCart.">
+  <title>Orders | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>My Orders</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="orders.html" aria-current="page">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="orders-heading">
+      <h2 id="orders-heading">Order History</h2>
+      <p>Welcome back! Here are your recent orders. <a href="login.html">Log in</a> to view full order details.</p>
+
+      <form method="get" aria-label="Order filters">
+        <label for="order-status">Filter by status:</label>
+        <select id="order-status" name="status">
+          <option value="all">All Orders</option>
+          <option value="pending">Pending</option>
+          <option value="processing">Processing</option>
+          <option value="shipped">Shipped</option>
+          <option value="delivered">Delivered</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+
+        <label for="order-date-from">From:</label>
+        <input type="date" id="order-date-from" name="from" value="2026-01-01">
+
+        <label for="order-date-to">To:</label>
+        <input type="date" id="order-date-to" name="to" value="2026-07-08">
+
+        <button type="submit">Filter</button>
+      </form>
+
+      <table>
+        <caption>Recent Orders</caption>
+        <thead>
+          <tr>
+            <th scope="col">Order #</th>
+            <th scope="col">Date</th>
+            <th scope="col">Items</th>
+            <th scope="col">Total</th>
+            <th scope="col">Status</th>
+            <th scope="col">Progress</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="#order-1042">#PC-1042</a></td>
+            <td><time datetime="2026-07-05">Jul 5, 2026</time></td>
+            <td>2 items</td>
+            <td><data value="134.98">$134.98</data></td>
+            <td>Shipped</td>
+            <td><progress value="75" max="100">75%</progress></td>
+            <td><a href="#order-1042">Track</a> | <a href="contact.html">Support</a></td>
+          </tr>
+          <tr>
+            <td><a href="#order-1038">#PC-1038</a></td>
+            <td><time datetime="2026-06-20">Jun 20, 2026</time></td>
+            <td>1 item</td>
+            <td><data value="89.99">$89.99</data></td>
+            <td>Delivered</td>
+            <td><progress value="100" max="100">100%</progress></td>
+            <td><a href="#order-1038">Details</a> | <a href="products.html">Reorder</a></td>
+          </tr>
+          <tr>
+            <td><a href="#order-1031">#PC-1031</a></td>
+            <td><time datetime="2026-06-01">Jun 1, 2026</time></td>
+            <td>3 items</td>
+            <td><data value="245.97">$245.97</data></td>
+            <td>Delivered</td>
+            <td><progress value="100" max="100">100%</progress></td>
+            <td><a href="#order-1031">Details</a> | <a href="products.html">Reorder</a></td>
+          </tr>
+          <tr>
+            <td><a href="#order-1025">#PC-1025</a></td>
+            <td><time datetime="2026-05-10">May 10, 2026</time></td>
+            <td>1 item</td>
+            <td><data value="199.99">$199.99</data></td>
+            <td>Delivered</td>
+            <td><progress value="100" max="100">100%</progress></td>
+            <td><a href="#order-1025">Details</a> | <a href="products.html">Reorder</a></td>
+          </tr>
+          <tr>
+            <td><a href="#order-1018">#PC-1018</a></td>
+            <td><time datetime="2026-04-22">Apr 22, 2026</time></td>
+            <td>2 items</td>
+            <td><data value="74.98">$74.98</data></td>
+            <td>Cancelled</td>
+            <td><progress value="25" max="100">25%</progress></td>
+            <td><a href="contact.html">Support</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="order-1042" aria-labelledby="order-1042-heading">
+      <h2 id="order-1042-heading">Order #PC-1042 Details</h2>
+      <p>Placed on <time datetime="2026-07-05T14:30:00">July 5, 2026 at 2:30 PM</time> · Status: <strong>Shipped</strong></p>
+
+      <p>Delivery progress: <progress value="75" max="100">75%</progress> — Estimated delivery: <time datetime="2026-07-10">July 10, 2026</time></p>
+
+      <table>
+        <caption>Order Items</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Qty</th>
+            <th scope="col">Price</th>
+            <th scope="col">Subtotal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="product-details.html?id=1">Wireless Headphones Pro</a></td>
+            <td>1</td>
+            <td><data value="89.99">$89.99</data></td>
+            <td><data value="89.99">$89.99</data></td>
+          </tr>
+          <tr>
+            <td><a href="product-details.html?id=6">Cotton T-Shirt Classic</a></td>
+            <td>2</td>
+            <td><data value="24.99">$24.99</data></td>
+            <td><data value="49.98">$49.98</data></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="3">Total (incl. tax &amp; shipping)</th>
+            <td><data value="134.98">$134.98</data></td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <details>
+        <summary>Shipping address</summary>
+        <address>
+          John Doe<br>
+          123 Main Street, Apt 4B<br>
+          San Francisco, CA 94102<br>
+          United States
+        </address>
+      </details>
+
+      <details>
+        <summary>Tracking information</summary>
+        <p>Carrier: FedEx · Tracking #: <code>FX1234567890US</code></p>
+        <ol>
+          <li><time datetime="2026-07-05T15:00:00">Jul 5</time> — Order confirmed</li>
+          <li><time datetime="2026-07-06T09:00:00">Jul 6</time> — Shipped from warehouse</li>
+          <li><time datetime="2026-07-07T12:00:00">Jul 7</time> — In transit</li>
+          <li><time datetime="2026-07-08T08:00:00">Jul 8</time> — Out for delivery (pending)</li>
+        </ol>
+      </details>
+    </section>
+
+    <section aria-labelledby="stats-heading">
+      <h2 id="stats-heading">Order Statistics</h2>
+      <table>
+        <caption>Your Shopping Summary</caption>
+        <tbody>
+          <tr>
+            <th scope="row">Total Orders</th>
+            <td>5</td>
+          </tr>
+          <tr>
+            <th scope="row">Total Spent</th>
+            <td><data value="745.91">$745.91</data></td>
+          </tr>
+          <tr>
+            <th scope="row">Average Order Value</th>
+            <td><data value="149.18">$149.18</data></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer Loyalty</th>
+            <td><meter value="72" min="0" max="100" low="30" high="80" optimum="100">Gold Member</meter></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart · <a href="contact.html">Order Support</a></small></p>
+  </footer>
+</body>
+</html>

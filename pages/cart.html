@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your shopping cart at PureCart — review items before checkout.">
+  <title>Shopping Cart | PureCart</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <hgroup>
+      <h1><a href="../index.html">PureCart</a></h1>
+      <p>Shopping Cart</p>
+    </hgroup>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="cart.html" aria-current="page">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="cart-heading">
+      <h2 id="cart-heading">Your Shopping Cart</h2>
+      <p>You have <strong>3 items</strong> in your cart. Review and proceed to checkout when ready.</p>
+
+      <label for="cart-progress">Checkout progress:</label>
+      <progress id="cart-progress" value="33" max="100">Step 1 of 3</progress>
+      <span>Step 1: Review Cart</span>
+
+      <form action="checkout.html" method="get" aria-label="Shopping cart">
+        <table>
+          <caption>Cart Items</caption>
+          <thead>
+            <tr>
+              <th scope="col">
+                <label><input type="checkbox" name="select_all" checked> Select</label>
+              </th>
+              <th scope="col">Product</th>
+              <th scope="col">Price</th>
+              <th scope="col">Quantity</th>
+              <th scope="col">Subtotal</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox" name="item" value="1" checked></td>
+              <td>
+                <a href="product-details.html?id=1">Wireless Headphones Pro</a><br>
+                <small>Color: Midnight Black</small>
+              </td>
+              <td><data value="89.99">$89.99</data></td>
+              <td>
+                <label for="qty-1">Qty:</label>
+                <input type="number" id="qty-1" name="qty_1" min="1" max="10" value="1">
+              </td>
+              <td><data value="89.99">$89.99</data></td>
+              <td>
+                <a href="wishlist.html">Save</a> |
+                <button type="submit" formaction="cart.html" name="remove" value="1">Remove</button>
+              </td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" name="item" value="2" checked></td>
+              <td>
+                <a href="product-details.html?id=3">Ergonomic Laptop Stand</a><br>
+                <small>Color: Silver</small>
+              </td>
+              <td><data value="45.00">$45.00</data></td>
+              <td>
+                <label for="qty-2">Qty:</label>
+                <input type="number" id="qty-2" name="qty_2" min="1" max="10" value="1">
+              </td>
+              <td><data value="45.00">$45.00</data></td>
+              <td>
+                <a href="wishlist.html">Save</a> |
+                <button type="submit" formaction="cart.html" name="remove" value="2">Remove</button>
+              </td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" name="item" value="3" checked></td>
+              <td>
+                <a href="product-details.html?id=6">Cotton T-Shirt Classic</a><br>
+                <small>Size: M · Color: White</small>
+              </td>
+              <td><data value="24.99">$24.99</data></td>
+              <td>
+                <label for="qty-3">Qty:</label>
+                <input type="number" id="qty-3" name="qty_3" min="1" max="10" value="2">
+              </td>
+              <td><data value="49.98">$49.98</data></td>
+              <td>
+                <a href="wishlist.html">Save</a> |
+                <button type="submit" formaction="cart.html" name="remove" value="3">Remove</button>
+              </td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="4">Subtotal</th>
+              <td colspan="2"><data value="184.97">$184.97</data></td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="4">Shipping</th>
+              <td colspan="2"><data value="0">FREE</data></td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="4">Tax (8%)</th>
+              <td colspan="2"><data value="14.80">$14.80</data></td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="4">Total</th>
+              <td colspan="2"><strong><data value="199.77">$199.77</data></strong></td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <fieldset>
+          <legend>Promo Code</legend>
+          <label for="promo">Enter promo code:</label>
+          <input type="text" id="promo" name="promo" placeholder="e.g. SAVE10" pattern="[A-Z0-9]+">
+          <button type="submit" formaction="cart.html" name="apply_promo" value="1">Apply</button>
+        </fieldset>
+
+        <p>
+          <button type="submit" formaction="cart.html">Update Cart</button>
+          <button type="submit" formaction="checkout.html">Proceed to Checkout</button>
+          <a href="products.html">Continue Shopping</a>
+        </p>
+      </form>
+    </section>
+
+    <aside aria-labelledby="shipping-info-heading">
+      <h2 id="shipping-info-heading">Shipping Information</h2>
+      <details open>
+        <summary>Free shipping details</summary>
+        <p>Orders over <data value="50">$50.00</data> qualify for free standard shipping. Your order qualifies!</p>
+      </details>
+      <details>
+        <summary>Estimated delivery</summary>
+        <p>Standard delivery: <time datetime="2026-07-15">July 15, 2026</time> – <time datetime="2026-07-17">July 17, 2026</time></p>
+      </details>
+
+      <p>Cart capacity: <meter value="3" min="0" max="20" low="15" high="18" optimum="5">3 of 20 items</meter></p>
+    </aside>
+
+    <section aria-labelledby="saved-heading">
+      <h2 id="saved-heading">Recently Viewed</h2>
+      <ul>
+        <li><a href="product-details.html?id=2">Smart Watch Series X</a></li>
+        <li><a href="product-details.html?id=5">Mechanical Keyboard RGB</a></li>
+        <li><a href="product-details.html?id=7">Running Shoes Pro</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> PureCart · Secure checkout · <a href="contact.html">Need help?</a></small></p>
+  </footer>
+</body>
+</html>
